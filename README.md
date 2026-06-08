@@ -1,16 +1,38 @@
-# React + Vite
+React Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Overview
 
-Currently, two official plugins are available:
+An interactive quiz application built with React that allows users to answer multiple-choice questions, navigate through the quiz, and view their final score upon completion. This project focuses on strengthening React fundamentals and application logic.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
 
-## React Compiler
+* Display quiz questions dynamically
+* Select and submit answers
+* Real-time score tracking
+* Conditional rendering for quiz progression
+* Final score and result display
+* Responsive user interface
+  
+Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+  
+React Concepts Implemented
 
-## Expanding the ESLint configuration
+* useState Hook
+* Event Handling
+* Conditional Rendering
+* Component-Based Architecture
+* State Management
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Learning Outcomes
+
+* Managing application state with React hooks
+* Handling user interactions efficiently
+* Building dynamic and interactive UIs
+* Implementing logic-driven application flow
+
+  
