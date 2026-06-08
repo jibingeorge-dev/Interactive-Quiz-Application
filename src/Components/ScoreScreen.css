@@ -1,0 +1,76 @@
+.score-wrap {
+  text-align: center;
+}
+
+.score-badge {
+  display: inline-block;
+  background: rgba(245, 197, 66, 0.12);
+  color: #f5c542;
+  font-size: 11px;
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(245, 197, 66, 0.25);
+  margin-bottom: 24px;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #f5c542;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 28px;
+  background: rgba(245, 197, 66, 0.06);
+}
+
+.score-num {
+  font-size: 36px;
+  color: #f5c542;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.score-den {
+  font-size: 13px;
+  color: #6b6b7a;
+  font-family: 'DM Mono', monospace;
+  margin-top: 2px;
+}
+
+.score-title {
+  font-size: 26px;
+  color: #f0ede8;
+  margin: 0 0 8px;
+  font-weight: 400;
+}
+
+.score-desc {
+  font-size: 14px;
+  color: #6b6b7a;
+  font-family: 'DM Sans', sans-serif;
+  margin-bottom: 32px;
+}
+
+.retry-btn {
+  padding: 14px 36px;
+  background: transparent;
+  color: #f5c542;
+  border: 1.5px solid #f5c542;
+  border-radius: 12px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background 0.2s;
+}
+
+.retry-btn:hover {
+  background: rgba(245, 197, 66, 0.1);
+}

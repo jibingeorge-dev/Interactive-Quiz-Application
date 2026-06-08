@@ -1,0 +1,18 @@
+.next-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #f5c542 0%, #c9a22a 100%);
+  color: #1a1200;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.next-btn:hover {
+  opacity: 0.88;
+}

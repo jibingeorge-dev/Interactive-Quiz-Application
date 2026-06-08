@@ -1,0 +1,15 @@
+.question-num {
+  font-size: 11px;
+  font-family: 'DM Mono', 'Courier New', monospace;
+  color: #6b6b7a;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.question-text {
+  font-size: 19px;
+  color: #f0ede8;
+  line-height: 1.5;
+  margin-bottom: 28px;
+  font-weight: 400;
+}

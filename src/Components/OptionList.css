@@ -1,0 +1,91 @@
+.options-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Base option button */
+.option-btn {
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1.5px solid #2a2a35;
+  background: #16161a;
+  color: #f0ede8;
+  cursor: pointer;
+  font-size: 15px;
+  font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.18s ease;
+  outline: none;
+  width: 100%;
+  text-align: left;
+}
+
+.option-btn:hover {
+  border-color: #6b6b7a;
+}
+
+/* Highlighted — selected but not yet confirmed */
+.option-btn.highlight {
+  border-color: #f5c542;
+  background: rgba(245, 197, 66, 0.07);
+}
+
+/* Correct answer */
+.option-btn.correct {
+  border-color: #3ecf6e;
+  background: rgba(62, 207, 110, 0.08);
+  color: #3ecf6e;
+  cursor: default;
+}
+
+/* Wrong answer */
+.option-btn.wrong {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+  cursor: default;
+}
+
+/* Idle after answered — disable hover */
+.option-btn.idle-answered {
+  cursor: default;
+}
+
+.option-btn.idle-answered:hover {
+  border-color: #2a2a35;
+}
+
+/* Option dot / label circle */
+.option-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1.5px solid #6b6b7a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 11px;
+  color: #6b6b7a;
+}
+
+.option-btn.highlight .option-dot {
+  border-color: #f5c542;
+  color: #f5c542;
+}
+
+.option-btn.correct .option-dot {
+  border-color: #3ecf6e;
+  color: #3ecf6e;
+}
+
+.option-btn.wrong .option-dot {
+  border-color: #ef4444;
+  color: #ef4444;
+}

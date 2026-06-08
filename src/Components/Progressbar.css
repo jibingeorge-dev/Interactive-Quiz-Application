@@ -1,0 +1,14 @@
+.progress-bar {
+  height: 3px;
+  background: #2a2a35;
+  border-radius: 2px;
+  margin-bottom: 32px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #f5c542, #3ecf6e);
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
